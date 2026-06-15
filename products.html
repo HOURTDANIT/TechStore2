@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products — Tech Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            ⚡ Tech Store
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active-page" href="products.html">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item ms-lg-2">
+                    <a class="nav-icon-link nav-link" href="#" title="Search">
+                        <i class="bi bi-search"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-icon-link nav-link" href="#" title="Wishlist">
+                        <i class="bi bi-heart"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-icon-link nav-link" href="#" title="Cart">
+                        <i class="bi bi-cart3"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<section class="products-hero">
+    <div class="container">
+        <div class="section-label" style="color:rgba(255,255,255,0.35);">Catalog</div>
+        <h1 class="mb-2">Our Products</h1>
+        <p class="mb-0">Browse our full range of premium tech products.</p>
+    </div>
+</section>
+
+<section class="py-section">
+    <div class="container">
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterProducts('all', this)">All</button>
+            <button class="filter-btn" onclick="filterProducts('laptop', this)">Laptops</button>
+            <button class="filter-btn" onclick="filterProducts('audio', this)">Audio</button>
+            <button class="filter-btn" onclick="filterProducts('phone', this)">Phones</button>
+            <button class="filter-btn" onclick="filterProducts('gaming', this)">Gaming</button>
+            <button class="filter-btn" onclick="filterProducts('monitor', this)">Monitors</button>
+            <button class="filter-btn" onclick="filterProducts('storage', this)">Storage</button>
+            <button class="filter-btn" onclick="filterProducts('accessory', this)">Accessories</button>
+        </div>
+
+        <div class="row g-4" id="productsGrid">
+
+            <div class="col-lg-3 col-md-6" data-category="laptop gaming">
+                <div class="card h-100">
+                    <img src="images/gaming laptoop.jpg" class="card-img-top" alt="Gaming Laptop">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Gaming Laptop</h5>
+                        <div class="card-price">$999</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Gaming Laptop','$999','High-performance gaming laptop with powerful graphics and fast SSD storage.','images/gaming laptoop.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="audio">
+                <div class="card h-100">
+                    <img src="images/wireless headphone.jpg" class="card-img-top" alt="Wireless Headphones">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Wireless Headphones</h5>
+                        <div class="card-price">$149</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Wireless Headphones','$149','Premium wireless headphones with crystal clear sound and noise cancellation.','images/wireless headphone.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="phone">
+                <div class="card h-100">
+                    <img src="images/smartphone.jpg" class="card-img-top" alt="Smartphone">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Smartphone</h5>
+                        <div class="card-price">$699</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Smartphone','$699','Modern smartphone with high-resolution camera and long battery life.','images/smartphone.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="gaming accessory">
+                <div class="card h-100">
+                    <img src="images/keyboard.jpg" class="card-img-top" alt="Mechanical Keyboard">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Mechanical Keyboard</h5>
+                        <div class="card-price">$129</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Mechanical Keyboard','$129','RGB mechanical keyboard designed for gaming and productivity.','images/keyboard.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="gaming accessory">
+                <div class="card h-100">
+                    <img src="images/gaming mouse.jpg" class="card-img-top" alt="Gaming Mouse">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Gaming Mouse</h5>
+                        <div class="card-price">$59</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Gaming Mouse','$59','High precision gaming mouse with customizable RGB lighting.','images/gaming mouse.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="monitor">
+                <div class="card h-100">
+                    <img src="images/monitor.jpg" class="card-img-top" alt="4K Monitor">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">4K Monitor</h5>
+                        <div class="card-price">$299</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('4K Monitor','$299','Ultra HD 4K monitor with vibrant colors and sharp display quality.','images/monitor.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="accessory">
+                <div class="card h-100">
+                    <img src="images/webcam.jpg" class="card-img-top" alt="Webcam">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Webcam</h5>
+                        <div class="card-price">$89</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Webcam','$89','HD webcam perfect for online meetings and video streaming.','images/webcam.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="audio">
+                <div class="card h-100">
+                    <img src="images/speaker.jpg" class="card-img-top" alt="Bluetooth Speaker">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Bluetooth Speaker</h5>
+                        <div class="card-price">$79</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Bluetooth Speaker','$79','Portable Bluetooth speaker with powerful sound and deep bass.','images/speaker.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="storage">
+                <div class="card h-100">
+                    <img src="images/usb.jpg" class="card-img-top" alt="USB Flash Drive">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">USB Flash Drive</h5>
+                        <div class="card-price">$25</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('USB Flash Drive','$25','Compact and reliable USB flash drive for everyday storage.','images/usb.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="storage">
+                <div class="card h-100">
+                    <img src="images/ssd.jpg" class="card-img-top" alt="SSD Storage">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">SSD Storage</h5>
+                        <div class="card-price">$120</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('SSD Storage','$120','Fast SSD storage providing quick loading speeds and reliability.','images/ssd.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="gaming">
+                <div class="card h-100">
+                    <img src="images/gaming chair.jpg" class="card-img-top" alt="Gaming Chair">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Gaming Chair</h5>
+                        <div class="card-price">$199</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Gaming Chair','$199','Ergonomic gaming chair designed for long and comfortable sessions.','images/gaming chair.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-category="phone">
+                <div class="card h-100">
+                    <img src="images/tablet.jpg" class="card-img-top" alt="Tablet">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Tablet</h5>
+                        <div class="card-price">$499</div>
+                        <a href="product-detail.html"
+                           class="btn btn-black mt-auto"
+                           onclick="saveProduct('Tablet','$499','Powerful tablet for work, study and entertainment.','images/tablet.jpg')">
+                            View Product
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="footer-brand">⚡ Tech Store</div>
+                <p class="footer-tagline">Your trusted destination for premium tech products at honest prices.</p>
+            </div>
+            <div class="col-lg-2 col-6">
+                <div class="footer-heading">Store</div>
+                <ul class="footer-links">
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="products.html">New Arrivals</a></li>
+                    <li><a href="products.html">Best Sellers</a></li>
+                    <li><a href="#">Deals</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-6">
+                <div class="footer-heading">Company</div>
+                <ul class="footer-links">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-6">
+                <div class="footer-heading">Support</div>
+                <ul class="footer-links">
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-6">
+                <div class="footer-heading">Legal</div>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">© 2026 Tech Store. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="#" class="footer-social-link"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="footer-social-link"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="footer-social-link"><i class="bi bi-twitter-x"></i></a>
+                <a href="#" class="footer-social-link"><i class="bi bi-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function saveProduct(name, price, description, image) {
+    localStorage.setItem("productName", name);
+    localStorage.setItem("productPrice", price);
+    localStorage.setItem("productDescription", description);
+    localStorage.setItem("productImage", image);
+}
+
+function filterProducts(category, btn) {
+    // Update active button
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    // Show/hide products
+    document.querySelectorAll('#productsGrid [data-category]').forEach(item => {
+        if (category === 'all' || item.dataset.category.includes(category)) {
+            item.style.display = '';
+        } else {
+            item.style.display = 'none';
+        }
+    });
+}
+</script>
+
+</body>
+</html>
